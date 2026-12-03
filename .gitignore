@@ -1,0 +1,12 @@
+/.venv
+/emergencyresponse.csv
+/emergencyresponse_cleaned.csv
+/excel_anlysis
+/karnataka_road_accidents_10000.csv
+/pedestriansafety.csv
+/pedestriansafety_cleaned.csv
+/project.py
+/roadaccidents_cleaned.csv
+/trafficroad saftey.csv
+/transportsafety.csv
+/transportsafety_cleaned.csv
