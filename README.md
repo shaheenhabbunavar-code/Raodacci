@@ -47,6 +47,7 @@ The final merged dataset contains 10,000 records and 37 columns.
 - Average Emergency Response Time: 25.53 minutes
 
 ## Power BI Dashboard
+![Power BI Dashboard](dashboard%20%281%29.png)
 The interactive dashboard provides KPI cards, accident trends, severity distribution, city-wise analysis and weather-based analysis.
 
 ## Streamlit Application
